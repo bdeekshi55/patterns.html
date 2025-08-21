@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Regex Validation Form</title>
+</head>
+<body>
+  <h2>Validation Form (Regex)</h2>
+  <form>
+    <!-- Mobile Validation -->
+    <label for="mobile">Mobile Number (+91...)</label>
+    <input type="text" id="mobile" name="mobile" 
+           pattern="\+91[6-9][0-9]{9}" 
+           title="Enter valid mobile number like +917457890123" required>
+
+    <!-- PIN Code Validation -->
+    <label for="pincode">PIN Code</label>
+    <input type="text" id="pincode" name="pincode" 
+           pattern="5[0-9]{5}" 
+           title="PIN code must start with 5 and contain 6 digits" required>
+
+    <!-- Aadhar Validation -->
+    <label for="aadhar">Aadhar Number</label>
+    <input type="text" id="aadhar" name="aadhar" 
+           pattern="[0-9]{12}" 
+           title="Aadhar must be 12 digits" required>
+
+    <!-- Bank Account Validation -->
+    <label for="bank">Bank Account Number</label>
+    <input type="text" id="bank" name="bank" 
+           pattern="[0-9]{9,18}" 
+           title="Bank account number must be between 9 and 18 digits" required>
+
+    <!-- PAN Card Validation -->
+    <label for="pan">PAN Card Number</label>
+    <input type="text" id="pan" name="pan" 
+           pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}" 
+           title="PAN format: 5 letters, 4 digits, 1 letter (e.g., ABCDE1234F)" required>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
